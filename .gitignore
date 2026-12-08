@@ -1,0 +1,4 @@
+/build/
+/variants/audio-only-src/build/
+/variants/*.hex
+__pycache__/

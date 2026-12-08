@@ -1,0 +1,25 @@
+{
+    "name": "Bad Apple Silent Video",
+    "description": "Monochrome Bad Apple video for micro:bit V2 with display shield.",
+    "dependencies": {
+        "core": "*",
+        "display-shield": "github:microbit-apps/display-shield#v1.1.5"
+    },
+    "files": [
+        "main.blocks",
+        "media.ts",
+        "player.ts",
+        "ba_decoder.h",
+        "ba_decoder.cpp",
+        "main.ts",
+        "main.py"
+    ],
+    "targetVersions": {
+        "target": "9.0.12",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "pyprj"
+}
